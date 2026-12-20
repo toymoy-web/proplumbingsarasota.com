@@ -34,6 +34,11 @@
 </style>
 <style id="batch8-visual-fit">@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 <style id="batch8-readback">@media(max-width:600px){main > .sec:has(+ #body-dispatch){padding-bottom:20px}main > #body-dispatch + .sec{padding-top:22px}}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -81,7 +86,7 @@
 <a class="btn mint" href="tel:+19412650412">📞 Call Emergency Line: (941) 265-0412</a>
 </div>
 </div>
-<section class="sec">
+<section class="sec" data-dispatch-previous>
 <div class="wrap">
 <div class="kick">Growth Timeline</div>
 <h2>Why North Port's Building Boom Shapes Today's Calls</h2>
@@ -91,11 +96,13 @@
 <div class="localbox">
 <p>North Port's agricultural origins also mean some older or more rural parcels, particularly away from the newer platted subdivisions, are still on well water and septic rather than municipal service. Changes the service mix for those specific properties toward septic tank pumping and well-related general repair rather than city-water concerns.</p>
 </div>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+19412650412">Call (941) 265-0412</a></section>
 </div>
 </section>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+19412650412">Call (941) 265-0412</a></section>
-<section class="sec soft">
+
+<section class="sec soft" data-dispatch-next>
 <div class="wrap">
 <div class="kick">A Landmark Worth Knowing</div>
 <h2>Warm Mineral Springs and the City's Character</h2>

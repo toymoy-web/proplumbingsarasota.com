@@ -34,6 +34,11 @@
 </style>
 <style id="batch8-visual-fit">@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 <style id="batch8-readback">@media(max-width:600px){main > .sec:has(+ #body-dispatch){padding-bottom:20px}main > #body-dispatch + .sec{padding-top:22px}}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -71,7 +76,7 @@
 </div>
 </div>
 </section>
-<section class="sec">
+<section class="sec" data-dispatch-previous>
 <div class="wrap">
 <div class="kick">The Neighborhood</div>
 <h2>Bungalows, a City Park and a Founder's Name</h2>
@@ -79,11 +84,13 @@
 <p>The neighborhood takes its name from John Hamilton Gillespie, Sarasota's first mayor, who died in 1923. Residential subdivisions in the area were platted starting in 1913, the Gillespie Park subdivision itself was platted in 1917, and in 1924 the City bought land for a park honoring him. The park sits at 10th Street and Gillespie Avenue and has lawn bowling, tennis courts and a playground.</p>
 <p>Most of the historic homes are American Craftsman bungalows built largely in the mid-1920s during the Florida land boom. Local coverage also describes older cottages sitting near newly built homes, as infill construction continues. The Historic Downtown Village shops along Fruitville Road mark the edge of the neighborhood nearest downtown.</p>
 </div>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+19412650412">Call (941) 265-0412</a></section>
 </div>
 </section>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+19412650412">Call (941) 265-0412</a></section>
-<section class="sec soft">
+
+<section class="sec soft" data-dispatch-next>
 <div class="wrap">
 <div class="kick">What It Means for Plumbing</div>
 <h2>When a 1920s Bungalow and a New Build Share a Street</h2>

@@ -34,6 +34,11 @@
 </style>
 <style id="batch8-visual-fit">@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 <style id="batch8-readback">@media(max-width:600px){main > .sec:has(+ #body-dispatch){padding-bottom:20px}main > #body-dispatch + .sec{padding-top:22px}}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -71,7 +76,7 @@
 </div>
 </div>
 </section>
-<section class="sec">
+<section class="sec" data-dispatch-previous>
 <div class="wrap">
 <div class="kick">The Neighborhood</div>
 <h2>From Overtown to Rosemary: The History Behind the Name</h2>
@@ -79,11 +84,13 @@
 <p>The area was part of the original plat of the Town of Sarasota in 1885, and Black residents began settling there in the 1890s. It was known as Overtown from the mid-1920s, and in 1994 it was officially named the Rosemary District, after Rosemary Cemetery, which was established in 1886 at Eighth Street and Central Avenue. Payne Chapel AME, at 513 Central Avenue, has stood in its current building since 1926.</p>
 <p>Redevelopment brought a great deal of new housing. The City approved the Rosemary Residential Overlay District in 2014, and a June 2017 report counted more than 1,100 residential units in development, including the 229-apartment CitySide complex at 700 Cocoanut Avenue. Restaurants with outdoor seating, galleries and salvage shops now share the district with homes and apartments.</p>
 </div>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+19412650412">Call (941) 265-0412</a></section>
 </div>
 </section>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+19412650412">Call (941) 265-0412</a></section>
-<section class="sec soft">
+
+<section class="sec soft" data-dispatch-next>
 <div class="wrap">
 <div class="kick">What It Means for Plumbing</div>
 <h2>Shared Buildings Change the Questions</h2>

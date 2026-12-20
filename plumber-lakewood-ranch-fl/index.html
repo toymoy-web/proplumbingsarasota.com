@@ -34,6 +34,11 @@
 </style>
 <style id="batch8-visual-fit">@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 <style id="batch8-readback">@media(max-width:600px){main > .sec:has(+ #body-dispatch){padding-bottom:20px}main > #body-dispatch + .sec{padding-top:22px}}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -81,7 +86,7 @@
 <a class="btn mint" href="tel:+19412650412">📞 Call Emergency Line: (941) 265-0412</a>
 </div>
 </div>
-<section class="sec">
+<section class="sec" data-dispatch-previous>
 <div class="wrap">
 <div class="kick">What Actually Breaks Here</div>
 <h2>New Construction Doesn't Mean No Plumbing Problems</h2>
@@ -91,11 +96,13 @@
 <div class="localbox">
 <p>Being inland rather than coastal also means Lakewood Ranch sees less of the flooding and high-water-table drainage pressure that shapes plumbing further west toward the Gulf, though heavy summer rain still affects the community's extensive lake and wetland-adjacent lots in neighborhoods like Savanna.</p>
 </div>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+19412650412">Call (941) 265-0412</a></section>
 </div>
 </section>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+19412650412">Call (941) 265-0412</a></section>
-<section class="sec soft">
+
+<section class="sec soft" data-dispatch-next>
 <div class="wrap">
 <div class="kick">A Community of Villages</div>
 <h2>Why Which Village Matters</h2>
